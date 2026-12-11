@@ -1,18 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
 <rect width="1600" height="900" fill="#F4F4F2"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#141414">FIG 03.2 — TOPOGRAPHIC OVERLAY SPECIMEN</text>
-<ellipse cx="800" cy="620" rx="700" ry="260" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<ellipse cx="800" cy="620" rx="560" ry="200" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<ellipse cx="800" cy="620" rx="420" ry="150" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<ellipse cx="800" cy="620" rx="280" ry="100" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<ellipse cx="800" cy="620" rx="150" ry="55" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<path d="M64 300 C 400 260, 900 340, 1536 280" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<path d="M64 390 C 400 350, 900 430, 1536 370" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<path d="M64 480 C 400 440, 900 520, 1536 460" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<path d="M64 570 C 400 530, 900 610, 1536 550" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<path d="M64 660 C 400 620, 900 700, 1536 640" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
-<rect x="550" y="120" width="500" height="140" fill="#F4F4F2" stroke="#8E9299" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="800" y="190" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">MASKED CLEAR FIELD — 1 K-PORTAL-HEIGHT</text>
-<text x="800" y="220" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">LOCKUP SITS HERE, CONTOURS NEVER ENTER</text>
-<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">CONTOURS 0.5 PT · 10–14% OPACITY · NO CLOSED ISLAND SMALLER THAN A K-PORTAL-HEIGHT</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414">FIG 03.2 — TOPOGRAPHIC OVERLAY SPECIMEN</text>
+<ellipse cx="800" cy="470" rx="120" ry="62" fill="none" stroke="#6E7278" stroke-width="1.2"/>
+<ellipse cx="800" cy="470" rx="210" ry="109" fill="none" stroke="#6E7278" stroke-width="1.2"/>
+<ellipse cx="800" cy="470" rx="300" ry="156" fill="none" stroke="#DFFF00" stroke-width="2.5"/>
+<ellipse cx="800" cy="470" rx="390" ry="203" fill="none" stroke="#6E7278" stroke-width="1.2"/>
+<ellipse cx="800" cy="470" rx="480" ry="250" fill="none" stroke="#6E7278" stroke-width="1.2"/>
+<text x="64" y="130" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#DFFF00" text-anchor="start" font-weight="400">CONTOUR INTERVAL 50 M</text>
+<text x="64" y="850" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E7278" text-anchor="start" font-weight="400">HEAT CONTOUR IN ACCENT · ALL OTHER CONTOURS IN MUTED · GRID 100 M</text>
+<line x1="160" y1="90" x2="160" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="320" y1="90" x2="320" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="480" y1="90" x2="480" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="640" y1="90" x2="640" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="800" y1="90" x2="800" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="960" y1="90" x2="960" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="1120" y1="90" x2="1120" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="1280" y1="90" x2="1280" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="1440" y1="90" x2="1440" y2="820" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="64" y1="180" x2="1536" y2="180" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="64" y1="320" x2="1536" y2="320" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="64" y1="460" x2="1536" y2="460" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="64" y1="600" x2="1536" y2="600" stroke="#D8D8D4" stroke-width="0.75"/>
+<line x1="64" y1="740" x2="1536" y2="740" stroke="#D8D8D4" stroke-width="0.75"/>
 </svg>

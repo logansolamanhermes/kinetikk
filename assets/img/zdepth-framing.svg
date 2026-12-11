@@ -1,19 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
 <rect width="1600" height="900" fill="#F4F4F2"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#141414">FIG 06.2 — Z-DEPTH FRAMING</text>
-<polygon points="64,900 64,640 500,560 900,660 1200,600 1536,700 1536,900" fill="#6E7278"/>
-<text x="200" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F4F4F2" text-anchor="start" font-weight="400">FOREGROUND RIDGE ≥ 18%</text>
-<rect x="640" y="380" width="320" height="420" fill="#141414"/>
-<text x="800" y="600" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#F4F4F2" text-anchor="middle" font-weight="400">SUBJECT</text>
-<polygon points="64,420 400,300 800,380 1200,300 1536,400 1536,180 64,180" fill="#C9C9C4" opacity="0.55"/>
-<text x="800" y="260" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">BACKGROUND RIDGE + PAPER SKY</text>
-<rect x="700" y="420" width="29" height="180" fill="#DFFF00"/><rect x="729" y="485" width="140" height="29" fill="#DFFF00" transform="rotate(-45 729 514)"/><rect x="729" y="514" width="140" height="29" fill="#DFFF00" transform="rotate(45 729 514)"/>
-<line x1="140" y1="520" x2="620" y2="520" stroke="#141414" stroke-width="1"/>
-<text x="140" y="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">FOREGROUND ≥ 18%</text>
-<text x="1080" y="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">K-PORTAL HEIGHT = 0.9X</text>
-<line x1="1050" y1="420" x2="1160" y2="420" stroke="#DFFF00" stroke-width="5"/><polygon points="1160,410 1160,430 1182,420" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
-<line x1="1150" y1="470" x2="1260" y2="470" stroke="#DFFF00" stroke-width="5"/><polygon points="1260,460 1260,480 1282,470" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
-<line x1="1250" y1="430" x2="1360" y2="430" stroke="#DFFF00" stroke-width="5"/><polygon points="1360,420 1360,440 1382,430" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
-<text x="1050" y="400" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">WIND-FLOW ARROWS — VOLT, OVER SHOULDERS, NEVER ACROSS THE FACE</text>
-<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">THREE PLANES · SUBJECT SHARP · PORTAL OVERLAPS MIDGROUND</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414">FIG 06.2 — Z-DEPTH FRAMING</text>
+<rect x="120" y="140" width="1360" height="420" fill="#FFFFFF" stroke="#6E7278" stroke-width="2"/>
+<text x="140" y="176" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">BACKGROUND · RIDGE</text>
+<rect x="420" y="300" width="760" height="420" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+<text x="440" y="336" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">MIDGROUND · SUBJECT</text>
+<rect x="120" y="560" width="1360" height="220" fill="#FFFFFF" stroke="#DFFF00" stroke-width="3"/>
+<text x="140" y="596" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">FOREGROUND · TERRAIN ≥18%</text>
+<g stroke="#141414" stroke-width="14" stroke-linecap="square" fill="none"><line x1="758" y1="435" x2="758" y2="585"/><line x1="758" y1="510" x2="845" y2="435"/><line x1="758" y1="510" x2="845" y2="585"/></g><circle cx="758" cy="510" r="9" fill="#DFFF00"/>
+<text x="64" y="850" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E7278" text-anchor="start" font-weight="400">THREE PLANES · SUBJECT SHARP THROUGH THE PORTAL · FOREGROUND OUT OF FOCUS</text>
 </svg>

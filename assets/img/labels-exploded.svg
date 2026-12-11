@@ -1,36 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
-<rect width="1600" height="1100" fill="#F4F4F2"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#141414">FIG 08.1 — LABELS EXPLODED VIEW</text>
-<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">(A) WATERPROOF ZIPPER PULL</text>
-<rect x="120" y="160" width="60" height="180" rx="0" fill="#141414"/>
-<rect x="133" y="230" width="6" height="40" fill="#F4F4F2"/><rect x="140" y="244" width="31" height="6" fill="#F4F4F2" transform="rotate(-45 140 251)"/><rect x="140" y="251" width="31" height="6" fill="#F4F4F2" transform="rotate(45 140 251)"/>
-<line x1="150" y1="340" x2="150" y2="420" stroke="#DFFF00" stroke-width="6"/>
-<text x="220" y="220" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">MOULDED CARBON PULL</text>
-<text x="220" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">K-PORTAL EMBOSSED, 6 MM</text>
-<text x="220" y="280" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">VOLT CORD LOOP, 3 MM</text>
-<text x="700" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">(B) WOVEN COLLAR LABEL</text>
-<rect x="700" y="160" width="420" height="150" fill="#141414"/>
-<rect x="765" y="205" width="10" height="60" fill="#F4F4F2"/><rect x="774" y="227" width="47" height="10" fill="#F4F4F2" transform="rotate(-45 774 236)"/><rect x="774" y="236" width="47" height="10" fill="#F4F4F2" transform="rotate(45 774 236)"/>
-<text x="850" y="245" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-3" fill="#F4F4F2" text-anchor="start" font-weight="700">KINETIKK</text>
-<text x="850" y="285" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#F4F4F2" text-anchor="start" font-weight="400">YOU ARE NOW ARTICULATED.</text>
-<text x="700" y="350" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">SATIN RIBBON 40 × 18 MM · DAMASK · PAPER THREAD</text>
-<text x="64" y="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">(C) SEAM-SEALED CARE TAG</text>
-<rect x="64" y="540" width="420" height="220" fill="#F4F4F2" stroke="#141414" stroke-width="1"/>
-<text x="90" y="590" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">WASH COLD.</text>
-<text x="90" y="632" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">ARTICULATED AT 4,200 M.</text>
-<text x="90" y="674" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">3-LAYER · TAPED SEAMS.</text>
-<text x="90" y="716" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">MADE FOR THE RIDGE.</text>
-<text x="520" y="600" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">IBM PLEX MONO 6 PT · +4%</text>
-<text x="520" y="630" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">SEAM-SEALED, NOT STITCHED</text>
-<text x="520" y="660" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">THROUGH THE MEMBRANE</text>
-<text x="700" y="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">(D) EXTERIOR HEM TAB</text>
-<rect x="700" y="540" width="150" height="150" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
-<rect x="741" y="575" width="13" height="80" fill="#141414"/><rect x="754" y="604" width="62" height="13" fill="#141414" transform="rotate(-45 754 617)"/><rect x="754" y="617" width="62" height="13" fill="#141414" transform="rotate(45 754 617)"/>
-<text x="890" y="600" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">12 × 12 MM · VOLT GROUND</text>
-<text x="890" y="630" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">K-PORTAL 6 MM · PAPER THREAD</text>
-<text x="890" y="660" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">BOTTOM LEFT HEM, 25 MM</text>
-<text x="890" y="690" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">FROM SIDE SEAM</text>
-<line x1="64" y1="860" x2="1536" y2="860" stroke="#141414" stroke-width="1"/>
-<text x="64" y="900" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">DIMENSIONS IN MONO · STITCH / BARTACK AS HAIRLINES · LOCKUP FIRST, REMINDER SECOND</text>
-<text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · LEGIBLE AT 300 MM / 400 LUX · K-PORTAL STRAIGHT AT 45°</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#F4F4F2"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414">FIG 08.1 — LABELS EXPLODED VIEW</text>
+<rect x="200" y="180" width="220" height="130" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+<g stroke="#141414" stroke-width="6" stroke-linecap="square" fill="none"><line x1="228" y1="223" x2="228" y2="267"/><line x1="228" y1="245" x2="253" y2="223"/><line x1="228" y1="245" x2="253" y2="267"/></g><circle cx="228" cy="245" r="5" fill="#DFFF00"/>
+<text x="300" y="240" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">KINETI</text>
+<text x="300" y="268" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#6E7278" text-anchor="start" font-weight="400">SIZE · CARE</text>
+<line x1="310" y1="310" x2="310" y2="348" stroke="#DFFF00" stroke-width="2"/>
+<text x="310" y="376" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#DFFF00" text-anchor="middle" font-weight="400">NECK LABEL · WOVEN</text>
+<rect x="520" y="270" width="220" height="130" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+<g stroke="#141414" stroke-width="6" stroke-linecap="square" fill="none"><line x1="548" y1="313" x2="548" y2="357"/><line x1="548" y1="335" x2="573" y2="313"/><line x1="548" y1="335" x2="573" y2="357"/></g><circle cx="548" cy="335" r="5" fill="#DFFF00"/>
+<text x="620" y="330" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">KINETI</text>
+<text x="620" y="358" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#6E7278" text-anchor="start" font-weight="400">SIZE · CARE</text>
+<line x1="630" y1="400" x2="630" y2="438" stroke="#DFFF00" stroke-width="2"/>
+<text x="630" y="466" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#DFFF00" text-anchor="middle" font-weight="400">CARE LABEL · PRINTED</text>
+<rect x="840" y="360" width="220" height="130" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+<g stroke="#141414" stroke-width="6" stroke-linecap="square" fill="none"><line x1="868" y1="403" x2="868" y2="447"/><line x1="868" y1="425" x2="893" y2="403"/><line x1="868" y1="425" x2="893" y2="447"/></g><circle cx="868" cy="425" r="5" fill="#DFFF00"/>
+<text x="940" y="420" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">KINETI</text>
+<text x="940" y="448" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#6E7278" text-anchor="start" font-weight="400">SIZE · CARE</text>
+<line x1="950" y1="490" x2="950" y2="528" stroke="#DFFF00" stroke-width="2"/>
+<text x="950" y="556" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#DFFF00" text-anchor="middle" font-weight="400">HANGTAG · BOARD</text>
+<rect x="1160" y="450" width="220" height="130" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+<g stroke="#141414" stroke-width="6" stroke-linecap="square" fill="none"><line x1="1188" y1="493" x2="1188" y2="537"/><line x1="1188" y1="515" x2="1213" y2="493"/><line x1="1188" y1="515" x2="1213" y2="537"/></g><circle cx="1188" cy="515" r="5" fill="#DFFF00"/>
+<text x="1260" y="510" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">KINETI</text>
+<text x="1260" y="538" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#6E7278" text-anchor="start" font-weight="400">SIZE · CARE</text>
+<line x1="1270" y1="580" x2="1270" y2="618" stroke="#DFFF00" stroke-width="2"/>
+<text x="1270" y="646" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#DFFF00" text-anchor="middle" font-weight="400">STUFF-SACK PRINT</text>
+<text x="64" y="850" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E7278" text-anchor="start" font-weight="400">EXPLODED VIEW · FOUR LABELS, ONE SYSTEM · LEADER LINES IN ACCENT</text>
 </svg>
