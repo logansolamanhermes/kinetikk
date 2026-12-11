@@ -51,7 +51,7 @@ PAGES = [
 CFG = {
     "title": "KINETIKK® Brand Identity Guidelines",
     "mantra": "ARTICULATED.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v1.1",
     "copyright": "2026 KINETIKK®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/kinetikk/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/kinetikk/issues/new?labels=feedback",

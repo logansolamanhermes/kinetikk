@@ -1,6 +1,6 @@
 ---
 title: Overview & Contents
-updated: Source of record · v1.0
+updated: Source of record · v1.1
 file: index.md
 ---
 # OVERVIEW & CONTENTS
@@ -72,4 +72,5 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 
 ## CHANGE LOG
 
+- **v1.1** — Skin reskin: the doc now embodies the brand — Carbon header and sidebar with Volt Yellow tick-bars, clipped-corner modular panels, tight-tracked grotesque display with aerospace mono, spec-sheet tables and a Carbon page footer. Content, structure and all 14 artworks unchanged.
 - **v1.0** — System published. Ten sections, fourteen artworks (11 SVG diagrams, 3 photographs), pure static HTML: every page carries its full rendered content, navigation, crumbs, pager and footer baked in at build time, with site config and the search index inlined — no runtime fetch of content/_config.json, content/*.md or content/_search.json is needed to read a page. Added `.nojekyll` so the legacy Jekyll deployment can no longer drop underscore-prefixed files. Artwork Register embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.
