@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#F4F4F2"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#141414">FIG 09.1 — CO-BRAND LOCKUP</text>
+<rect x="120" y="180" width="14" height="90" fill="#141414"/><rect x="134" y="212" width="70" height="14" fill="#141414" transform="rotate(-45 134 227)"/><rect x="134" y="227" width="70" height="14" fill="#141414" transform="rotate(45 134 227)"/>
+<text textLength="360" lengthAdjust="spacingAndGlyphs" x="280" y="255" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">KINETIKK</text>
+<rect x="700" y="180" width="2" height="90" fill="#141414"/>
+<text x="760" y="240" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">PARTNER</text>
+<text x="64" y="330" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">KINETIKK AT 1.2X · 1 PT RULE, ONE K-PORTAL-HEIGHT · PARTNER AT 1.0X</text>
+<text x="64" y="400" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">STACKED VARIANT</text>
+<rect x="180" y="446" width="8" height="48" fill="#141414"/><rect x="188" y="463" width="37" height="8" fill="#141414" transform="rotate(-45 188 471)"/><rect x="188" y="471" width="37" height="8" fill="#141414" transform="rotate(45 188 471)"/>
+<text x="280" y="480" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="52" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">KINETIKK</text>
+<text x="280" y="520" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">PARTNER</text>
+<text x="700" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#C8102E" text-anchor="start" font-weight="600">EQUAL SIZING — PROHIBITED</text>
+<text x="700" y="540" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="36" letter-spacing="-3" fill="#C8102E" text-anchor="start" font-weight="700">KINETIKK = PARTNER</text>
+<line x1="690" y1="500" x2="1250" y2="560" stroke="#C8102E" stroke-width="4"/>
+<text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">CLEAR SPACE ONE K-PORTAL-HEIGHT AROUND THE COMPOSITE · MIN. WIDTH 120 PX / 40 MM</text>
+</svg>

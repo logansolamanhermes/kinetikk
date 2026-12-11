@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#F4F4F2"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#141414">FIG 03.2 — TOPOGRAPHIC OVERLAY SPECIMEN</text>
+<ellipse cx="800" cy="620" rx="700" ry="260" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<ellipse cx="800" cy="620" rx="560" ry="200" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<ellipse cx="800" cy="620" rx="420" ry="150" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<ellipse cx="800" cy="620" rx="280" ry="100" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<ellipse cx="800" cy="620" rx="150" ry="55" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<path d="M64 300 C 400 260, 900 340, 1536 280" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<path d="M64 390 C 400 350, 900 430, 1536 370" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<path d="M64 480 C 400 440, 900 520, 1536 460" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<path d="M64 570 C 400 530, 900 610, 1536 550" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<path d="M64 660 C 400 620, 900 700, 1536 640" fill="none" stroke="#141414" stroke-width="1" opacity="0.12"/>
+<rect x="550" y="120" width="500" height="140" fill="#F4F4F2" stroke="#8E9299" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="800" y="190" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">MASKED CLEAR FIELD — 1 K-PORTAL-HEIGHT</text>
+<text x="800" y="220" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">LOCKUP SITS HERE, CONTOURS NEVER ENTER</text>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">CONTOURS 0.5 PT · 10–14% OPACITY · NO CLOSED ISLAND SMALLER THAN A K-PORTAL-HEIGHT</text>
+</svg>

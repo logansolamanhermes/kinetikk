@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#F4F4F2"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#141414">FIG 07.1 — INDEX GLIDE STORYBOARD</text>
+<rect x="64" y="110" width="220" height="300" fill="#F4F4F2" stroke="#141414" stroke-width="1"/>
+<rect x="84" y="200" width="4" height="70" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="174" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="middle" font-weight="400">ARTICULATED</text>
+<text x="174" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">FRAME 1</text>
+<rect x="316" y="110" width="220" height="300" fill="#F4F4F2" stroke="#141414" stroke-width="1"/>
+<rect x="366" y="200" width="4" height="70" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="426" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="middle" font-weight="400">ARTICULATED</text>
+<text x="426" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">FRAME 2</text>
+<rect x="568" y="110" width="220" height="300" fill="#F4F4F2" stroke="#141414" stroke-width="1"/>
+<rect x="648" y="200" width="4" height="70" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="678" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="middle" font-weight="400">ARTICULATED</text>
+<text x="678" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">FRAME 3</text>
+<rect x="820" y="110" width="220" height="300" fill="#F4F4F2" stroke="#141414" stroke-width="1"/>
+<rect x="930" y="200" width="4" height="70" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="930" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="middle" font-weight="400">ARTICULATED</text>
+<text x="930" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">FRAME 4</text>
+<rect x="1072" y="110" width="220" height="300" fill="#F4F4F2" stroke="#141414" stroke-width="1"/>
+<rect x="1212" y="200" width="4" height="70" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="1182" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="middle" font-weight="400">ARTICULATED</text>
+<text x="1182" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">FRAME 5</text>
+<rect x="1324" y="110" width="220" height="300" fill="#F4F4F2" stroke="#141414" stroke-width="1"/>
+<rect x="1494" y="200" width="4" height="70" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="1434" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="middle" font-weight="400">ARTICULATED</text>
+<text x="1434" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="middle" font-weight="400">FRAME 6</text>
+<path d="M100 520 C 500 470, 900 560, 1500 480" fill="none" stroke="#141414" stroke-width="2"/>
+<text x="100" y="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">EASING — CUBIC-BEZIER(.22,.61,.36,1)</text>
+<rect x="1480" y="110" width="10" height="300" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">MIN VELOCITY 4% · NEVER 0 · SEAMLESS LOOP, NO VISIBLE RESET</text>
+</svg>

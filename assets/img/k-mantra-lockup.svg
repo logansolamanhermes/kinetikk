@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
+<rect width="1600" height="420" fill="#F4F4F2"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#141414">FIG 02.2 — MANTRA LOCKUP</text>
+<rect x="260" y="164" width="12" height="74" fill="#141414"/><rect x="272" y="191" width="58" height="12" fill="#141414" transform="rotate(-45 272 202)"/><rect x="272" y="202" width="58" height="12" fill="#141414" transform="rotate(45 272 202)"/>
+<text textLength="380" lengthAdjust="spacingAndGlyphs" x="400" y="242" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="114" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">KINETIKK</text>
+<text x="796" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#141414">®</text>
+<rect x="846" y="160" width="4" height="82" fill="#DFFF00" stroke="#141414" stroke-width="1"/>
+<text x="848" y="300" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="middle" font-weight="400">2 PT</text>
+<text x="888" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="6.2" fill="#141414">ARTICULATED.</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8E9299" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+</svg>
